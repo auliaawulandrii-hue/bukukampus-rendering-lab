@@ -1,0 +1,20 @@
+{
+  "name": "bukukampus-rendering-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "BukuKampus — praktikum hybrid rendering Pekan 13",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "test:data": "node --test scripts/data.test.mjs",
+    "profile:http": "node scripts/profile-http.mjs"
+  },
+  "dependencies": {
+    "next": "14.2.15",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "type": "module"
+}
